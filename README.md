@@ -1,5 +1,5 @@
 
-# Практичне вивчення Git та GitHub
+# Git та GitHub — версія FEATURE
 
 # Навчальний проєкт з Git та GitHub
 
